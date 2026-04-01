@@ -1,0 +1,2410 @@
+{
+    "هندسة الحاسبات ق.م //": {
+        "ECE2103 - Data Structure & Algorithms ": {
+            "C": [
+                {
+                    "Group": "C",
+                    "Instructor": "محمد  حمدي كمال عبدالعظيم",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Saturday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "C",
+                    "Instructor": "هايدي  عماد الدين حسن عثمان",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Sunday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "T": [
+                {
+                    "Group": "T",
+                    "Instructor": "N/A",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Saturday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "T",
+                    "Instructor": "N/A",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Saturday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "U": [
+                {
+                    "Group": "U",
+                    "Instructor": "N/A",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Saturday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "U",
+                    "Instructor": "محمد  سمير محمد بده",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Saturday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "S": [
+                {
+                    "Group": "S",
+                    "Instructor": "N/A",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Saturday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "S",
+                    "Instructor": "ريهام عثمان احمد الصافى",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Tuesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "V": [
+                {
+                    "Group": "V",
+                    "Instructor": "N/A",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Saturday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "V",
+                    "Instructor": "محمد  سمير محمد بده",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Sunday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ],
+            "D": [
+                {
+                    "Group": "D",
+                    "Instructor": "هايدي  عماد الدين حسن عثمان",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Sunday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "D",
+                    "Instructor": "ريهام عثمان احمد الصافى",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Wednesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "B": [
+                {
+                    "Group": "B",
+                    "Instructor": "مجد نبيل نصرى نعمه",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "B",
+                    "Instructor": "هايدي  عماد الدين حسن عثمان",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Thursday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ],
+            "R": [
+                {
+                    "Group": "R",
+                    "Instructor": "ريهام عثمان احمد الصافى",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Tuesday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "R",
+                    "Instructor": "هايدي  عماد الدين حسن عثمان",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Thursday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "Q": [
+                {
+                    "Group": "Q",
+                    "Instructor": "ريهام عثمان احمد الصافى",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Wednesday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "Q",
+                    "Instructor": "هايدي  عماد الدين حسن عثمان",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Thursday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "A": [
+                {
+                    "Group": "A",
+                    "Instructor": "مجد نبيل نصرى نعمه",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Thursday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "A",
+                    "Instructor": "هايدي  عماد الدين حسن عثمان",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2103 - Data Structure & Algorithms ",
+                    "Day": "Thursday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ]
+        },
+        "ECE2201 - Digital Logic Design ": {
+            "G": [
+                {
+                    "Group": "G",
+                    "Instructor": "دينا محمد علي ابو الدهب",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Sunday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "G",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "G",
+                    "Instructor": "محمد المدثر حسين احمد",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "J": [
+                {
+                    "Group": "J",
+                    "Instructor": "دينا محمد علي ابو الدهب",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Sunday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "J",
+                    "Instructor": "دينا محمد علي ابو الدهب",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "J",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ],
+            "M": [
+                {
+                    "Group": "M",
+                    "Instructor": "محمد  علاء محمد مراد",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Sunday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "M",
+                    "Instructor": "محمد  علاء محمد مراد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Sunday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "M",
+                    "Instructor": "هنادى حسين عبدالقادر صالح",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Wednesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "F": [
+                {
+                    "Group": "F",
+                    "Instructor": "محمد المدثر حسين احمد",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Sunday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "F",
+                    "Instructor": "محمد المدثر حسين احمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "F",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Wednesday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "I": [
+                {
+                    "Group": "I",
+                    "Instructor": "محمد المدثر حسين احمد",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Sunday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "I",
+                    "Instructor": "محمد المدثر حسين احمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "I",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Wednesday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "H": [
+                {
+                    "Group": "H",
+                    "Instructor": "دينا محمد علي ابو الدهب",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Sunday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "H",
+                    "Instructor": "محمد المدثر حسين احمد",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "H",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ],
+            "K": [
+                {
+                    "Group": "K",
+                    "Instructor": "دينا محمد علي ابو الدهب",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Sunday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "K",
+                    "Instructor": "دينا محمد علي ابو الدهب",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "K",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ],
+            "E": [
+                {
+                    "Group": "E",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Monday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "E",
+                    "Instructor": "دينا محمد علي ابو الدهب",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Thursday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "E",
+                    "Instructor": "دينا محمد علي ابو الدهب",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2201 - Digital Logic Design ",
+                    "Day": "Thursday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ]
+        },
+        "ECE2104 - Object-Oriented Programming ": {
+            "P": [
+                {
+                    "Group": "P",
+                    "Instructor": "مصطفى  سيد عبدالمنعم مصطفى",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Saturday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "P",
+                    "Instructor": "احمد  عوض الله احمد سليمان",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Sunday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "V": [
+                {
+                    "Group": "V",
+                    "Instructor": "مصطفى  سيد عبدالمنعم مصطفى",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Saturday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "V",
+                    "Instructor": "هيثم علاء الدين عبد الله محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Sunday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "W": [
+                {
+                    "Group": "W",
+                    "Instructor": "عبدالملك  اسامه محمد  صبحي",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Saturday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "W",
+                    "Instructor": "هيثم علاء الدين عبد الله محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Sunday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "R": [
+                {
+                    "Group": "R",
+                    "Instructor": "احمد  عوض الله احمد سليمان",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Sunday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "R",
+                    "Instructor": "داليا  مجدي محمد طلعت الالفي",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Tuesday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "Q": [
+                {
+                    "Group": "Q",
+                    "Instructor": "احمد  عوض الله احمد سليمان",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Sunday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "Q",
+                    "Instructor": "مجد نبيل نصرى نعمه",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Thursday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "S": [
+                {
+                    "Group": "S",
+                    "Instructor": "احمد  عوض الله احمد سليمان",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Sunday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "S",
+                    "Instructor": "داليا  مجدي محمد طلعت الالفي",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "T": [
+                {
+                    "Group": "T",
+                    "Instructor": "هيثم علاء الدين عبد الله محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Sunday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "T",
+                    "Instructor": "داليا  مجدي محمد طلعت الالفي",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Tuesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "U": [
+                {
+                    "Group": "U",
+                    "Instructor": "هيثم علاء الدين عبد الله محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Sunday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "U",
+                    "Instructor": "مجد نبيل نصرى نعمه",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "X": [
+                {
+                    "Group": "X",
+                    "Instructor": "عبدالملك  اسامه محمد  صبحي",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Wednesday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "X",
+                    "Instructor": "هيثم علاء الدين عبد الله محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Wednesday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "Y": [
+                {
+                    "Group": "Y",
+                    "Instructor": "عبدالملك  اسامه محمد  صبحي",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Wednesday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "Y",
+                    "Instructor": "هيثم علاء الدين عبد الله محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2104 - Object-Oriented Programming ",
+                    "Day": "Wednesday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ]
+        },
+        "EBA2202 - Vector and Complex Analysis ": {
+            "A4": [
+                {
+                    "Group": "A4",
+                    "Instructor": "فاطمة الزهراء جمعة عبد الحليم ابراهيم",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "A4",
+                    "Instructor": "محمود مصطفى محمود رجب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "A2": [
+                {
+                    "Group": "A2",
+                    "Instructor": "فاطمة الزهراء جمعة عبد الحليم ابراهيم",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "A2",
+                    "Instructor": "محمود مصطفى محمود رجب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "4": [
+                {
+                    "Group": "4",
+                    "Instructor": "محمد مصطفى محمود مصطفى بسيونى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "4",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "A7": [
+                {
+                    "Group": "A7",
+                    "Instructor": "محمد مصطفى محمود مصطفى بسيونى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "A7",
+                    "Instructor": "محمود مصطفى محمود رجب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "B4": [
+                {
+                    "Group": "B4",
+                    "Instructor": "فاطمة الزهراء جمعة عبد الحليم ابراهيم",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "B4",
+                    "Instructor": "محمود مصطفى محمود رجب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "A3": [
+                {
+                    "Group": "A3",
+                    "Instructor": "محمد مصطفى محمود مصطفى بسيونى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "A3",
+                    "Instructor": "تامر مصطفى عبدالفتاح محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "C8": [
+                {
+                    "Group": "C8",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "C8",
+                    "Instructor": "محمد عادل سعيد محمد البسيونى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "A8": [
+                {
+                    "Group": "A8",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "A8",
+                    "Instructor": "جمانة محمد اغيد الدقاق",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "A0": [
+                {
+                    "Group": "A0",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "A0",
+                    "Instructor": "محمد  عبدالمنعم  عبدالفتاح برج",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "A6": [
+                {
+                    "Group": "A6",
+                    "Instructor": "محمود مصطفى محمود رجب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "A6",
+                    "Instructor": "فاطمة الزهراء جمعة عبد الحليم ابراهيم",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "C9": [
+                {
+                    "Group": "C9",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "C9",
+                    "Instructor": "محمد  احمد بيومى عبدالنبي",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "D2": [
+                {
+                    "Group": "D2",
+                    "Instructor": "تامر مصطفى عبدالفتاح محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "D2",
+                    "Instructor": "محمد مصطفى محمود مصطفى بسيونى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "D3": [
+                {
+                    "Group": "D3",
+                    "Instructor": "تامر مصطفى عبدالفتاح محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "D3",
+                    "Instructor": "محمد عادل سعيد محمد البسيونى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "A9": [
+                {
+                    "Group": "A9",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "A9",
+                    "Instructor": "جمانة محمد اغيد الدقاق",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "D4": [
+                {
+                    "Group": "D4",
+                    "Instructor": "تامر مصطفى عبدالفتاح محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "D4",
+                    "Instructor": "محمد عادل سعيد محمد البسيونى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "E3": [
+                {
+                    "Group": "E3",
+                    "Instructor": "تامر مصطفى عبدالفتاح محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "E3",
+                    "Instructor": "تامر مصطفى عبدالفتاح محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "D5": [
+                {
+                    "Group": "D5",
+                    "Instructor": "تامر مصطفى عبدالفتاح محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "D5",
+                    "Instructor": "تامر مصطفى عبدالفتاح محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "A1": [
+                {
+                    "Group": "A1",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "A1",
+                    "Instructor": "محمد  عبدالمنعم  عبدالفتاح برج",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "2": [
+                {
+                    "Group": "2",
+                    "Instructor": "محمد  احمد بيومى عبدالنبي",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "2",
+                    "Instructor": "تامر مصطفى عبدالفتاح محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "5": [
+                {
+                    "Group": "5",
+                    "Instructor": "محمد  احمد بيومى عبدالنبي",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "5",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "0": [
+                {
+                    "Group": "0",
+                    "Instructor": "محمد  احمد بيومى عبدالنبي",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "0",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "A5": [
+                {
+                    "Group": "A5",
+                    "Instructor": "جمانة محمد اغيد الدقاق",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "A5",
+                    "Instructor": "تامر مصطفى عبدالفتاح محمد",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "1": [
+                {
+                    "Group": "1",
+                    "Instructor": "محمد  احمد بيومى عبدالنبي",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "1",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "B2": [
+                {
+                    "Group": "B2",
+                    "Instructor": "محمود مصطفى محمود رجب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "B2",
+                    "Instructor": "فاطمة الزهراء جمعة عبد الحليم ابراهيم",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "B3": [
+                {
+                    "Group": "B3",
+                    "Instructor": "محمود مصطفى محمود رجب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "B3",
+                    "Instructor": "جمانة محمد اغيد الدقاق",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "D0": [
+                {
+                    "Group": "D0",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "D0",
+                    "Instructor": "محمد  احمد بيومى عبدالنبي",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "D1": [
+                {
+                    "Group": "D1",
+                    "Instructor": "عماد عبدالله سيد مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "D1",
+                    "Instructor": "محمد  احمد بيومى عبدالنبي",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "C6": [
+                {
+                    "Group": "C6",
+                    "Instructor": "محمد فتحى امام على",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "C6",
+                    "Instructor": "محمد مصطفى محمود مصطفى بسيونى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "C7": [
+                {
+                    "Group": "C7",
+                    "Instructor": "محمد فتحى امام على",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "C7",
+                    "Instructor": "محمد مصطفى محمود مصطفى بسيونى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "B0": [
+                {
+                    "Group": "B0",
+                    "Instructor": "محمود مصطفى محمود رجب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "B0",
+                    "Instructor": "محمود مصطفى محمود رجب",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "B1": [
+                {
+                    "Group": "B1",
+                    "Instructor": "محمود مصطفى محمود رجب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "B1",
+                    "Instructor": "فاطمة الزهراء جمعة عبد الحليم ابراهيم",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EBA2202 - Vector and Complex Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ]
+        },
+        "ECE2401 - Discrete Mathematics ": {
+            "Q": [
+                {
+                    "Group": "Q",
+                    "Instructor": "مريم   محمد علي محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Saturday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "Q",
+                    "Instructor": "ندا مصطفى عبد العظيم مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Monday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "P": [
+                {
+                    "Group": "P",
+                    "Instructor": "مريم   محمد علي محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Saturday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "P",
+                    "Instructor": "ندا مصطفى عبد العظيم مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Monday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "S": [
+                {
+                    "Group": "S",
+                    "Instructor": "روان  محمد صلاح عواد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Monday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "S",
+                    "Instructor": "ندا مصطفى عبد العظيم مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Tuesday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "X": [
+                {
+                    "Group": "X",
+                    "Instructor": "روان  محمد صلاح عواد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "X",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Wednesday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ],
+            "R": [
+                {
+                    "Group": "R",
+                    "Instructor": "روان  محمد صلاح عواد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Monday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "R",
+                    "Instructor": "ندا مصطفى عبد العظيم مصطفى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Tuesday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "V": [
+                {
+                    "Group": "V",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Tuesday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "V",
+                    "Instructor": "روان  محمد صلاح عواد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Wednesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "W": [
+                {
+                    "Group": "W",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Tuesday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "W",
+                    "Instructor": "روان  محمد صلاح عواد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Thursday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "T": [
+                {
+                    "Group": "T",
+                    "Instructor": "روان  محمد صلاح عواد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Wednesday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "T",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Thursday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ],
+            "U": [
+                {
+                    "Group": "U",
+                    "Instructor": "روان  محمد صلاح عواد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Thursday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "U",
+                    "Instructor": "حسام الدين  ابوبكر بدر حسن",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2401 - Discrete Mathematics ",
+                    "Day": "Thursday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ]
+        },
+        "EEC2320 - Electronics I ": {
+            "0": [
+                {
+                    "Group": "0",
+                    "Instructor": "سيف الدين  سامح حسن محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "0",
+                    "Instructor": "محمد جمال محمد كمال الدين",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "T": [
+                {
+                    "Group": "T",
+                    "Instructor": "هاجر  ياسر  محمد  رسلان",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "T",
+                    "Instructor": "شيرى حشمت حارث قريصة",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "S": [
+                {
+                    "Group": "S",
+                    "Instructor": "هاجر  ياسر  محمد  رسلان",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "S",
+                    "Instructor": "شيرى حشمت حارث قريصة",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "1": [
+                {
+                    "Group": "1",
+                    "Instructor": "سيف الدين  سامح حسن محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "1",
+                    "Instructor": "محمد جمال محمد كمال الدين",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "Y": [
+                {
+                    "Group": "Y",
+                    "Instructor": "سيف الدين  سامح حسن محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "Y",
+                    "Instructor": "محمد جمال محمد كمال الدين",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "X": [
+                {
+                    "Group": "X",
+                    "Instructor": "سيف الدين  سامح حسن محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "X",
+                    "Instructor": "شيرى حشمت حارث قريصة",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "W": [
+                {
+                    "Group": "W",
+                    "Instructor": "سيف الدين  سامح حسن محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "W",
+                    "Instructor": "شيرى حشمت حارث قريصة",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "Z": [
+                {
+                    "Group": "Z",
+                    "Instructor": "محمد جمال محمد كمال الدين",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Sunday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "Z",
+                    "Instructor": "سيف الدين  سامح حسن محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "R": [
+                {
+                    "Group": "R",
+                    "Instructor": "مريم  صبري عيسى بيومي",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Monday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "R",
+                    "Instructor": "شيرى حشمت حارث قريصة",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Tuesday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "Q": [
+                {
+                    "Group": "Q",
+                    "Instructor": "مريم  صبري عيسى بيومي",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Monday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "Q",
+                    "Instructor": "شيرى حشمت حارث قريصة",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Tuesday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "V": [
+                {
+                    "Group": "V",
+                    "Instructor": "سيف الدين  سامح حسن محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Tuesday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "V",
+                    "Instructor": "محمد جمال محمد كمال الدين",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Tuesday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "U": [
+                {
+                    "Group": "U",
+                    "Instructor": "سيف الدين  سامح حسن محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "U",
+                    "Instructor": "محمد جمال محمد كمال الدين",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEC2320 - Electronics I ",
+                    "Day": "Tuesday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ]
+        },
+        "EEE2305 - Electrical Circuits II ": {
+            "U": [
+                {
+                    "Group": "U",
+                    "Instructor": "حازم مجدي احمد محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Saturday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "U",
+                    "Instructor": "ميرنا فؤاد عبدالسلام عبدالمعطى على",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Thursday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "S": [
+                {
+                    "Group": "S",
+                    "Instructor": "حازم مجدي احمد محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Saturday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "S",
+                    "Instructor": "هادى ماجد راغب الحلو",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Tuesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "P": [
+                {
+                    "Group": "P",
+                    "Instructor": "هادى ماجد راغب الحلو",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Saturday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "P",
+                    "Instructor": "هادى ماجد راغب الحلو",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "Q": [
+                {
+                    "Group": "Q",
+                    "Instructor": "N/A",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Saturday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "Q",
+                    "Instructor": "هادى ماجد راغب الحلو",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "R": [
+                {
+                    "Group": "R",
+                    "Instructor": "N/A",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Saturday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "R",
+                    "Instructor": "هادى ماجد راغب الحلو",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Tuesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "T": [
+                {
+                    "Group": "T",
+                    "Instructor": "حازم مجدي احمد محمد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Saturday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "T",
+                    "Instructor": "ميرنا فؤاد عبدالسلام عبدالمعطى على",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Thursday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "V": [
+                {
+                    "Group": "V",
+                    "Instructor": "ميرنا فؤاد عبدالسلام عبدالمعطى على",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Sunday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "V",
+                    "Instructor": "ميرنا فؤاد عبدالسلام عبدالمعطى على",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Tuesday",
+                    "start-time": 7,
+                    "end-time": 8
+                }
+            ],
+            "W": [
+                {
+                    "Group": "W",
+                    "Instructor": "ميرنا فؤاد عبدالسلام عبدالمعطى على",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Sunday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "W",
+                    "Instructor": "احمد علاء الدين ابراهيم حسين متولي دهشان",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Wednesday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "X": [
+                {
+                    "Group": "X",
+                    "Instructor": "احمد علاء الدين ابراهيم حسين متولي دهشان",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Monday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "X",
+                    "Instructor": "N/A",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "EEE2305 - Electrical Circuits II ",
+                    "Day": "Wednesday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ]
+        },
+        "ECE2202 - Digital Systems Analysis ": {
+            "R": [
+                {
+                    "Group": "R",
+                    "Instructor": "عمر محمود صبرى محمد سيف",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "R",
+                    "Instructor": "احمد  محمد احمد مرسى",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "R",
+                    "Instructor": "احمد  محمد احمد مرسى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "U": [
+                {
+                    "Group": "U",
+                    "Instructor": "ريم  محمد ابراهيم مصطفي",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "U",
+                    "Instructor": "لينا   محمد على عبدالخالق",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "U",
+                    "Instructor": "احمد حسن عبدالله الديب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ],
+            "Q": [
+                {
+                    "Group": "Q",
+                    "Instructor": "ريم  محمد ابراهيم مصطفي",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "Q",
+                    "Instructor": "لينا   محمد على عبدالخالق",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Monday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "Q",
+                    "Instructor": "عمر محمود صبرى محمد سيف",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 9,
+                    "end-time": 10
+                }
+            ],
+            "T": [
+                {
+                    "Group": "T",
+                    "Instructor": "عمر  عزت عبدالرحيم محمد",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "T",
+                    "Instructor": "احمد حسن عبدالله الديب",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "T",
+                    "Instructor": "احمد  محمد احمد مرسى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "S": [
+                {
+                    "Group": "S",
+                    "Instructor": "عمر محمود صبرى محمد سيف",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Saturday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "S",
+                    "Instructor": "احمد  محمد احمد مرسى",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 1,
+                    "end-time": 2
+                },
+                {
+                    "Group": "S",
+                    "Instructor": "لينا   محمد على عبدالخالق",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 11,
+                    "end-time": 12
+                }
+            ],
+            "X": [
+                {
+                    "Group": "X",
+                    "Instructor": "لينا   محمد على عبدالخالق",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "X",
+                    "Instructor": "N/A",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "X",
+                    "Instructor": "محمد يوسف محمود محمد الجناينى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 3,
+                    "end-time": 4
+                }
+            ],
+            "Y": [
+                {
+                    "Group": "Y",
+                    "Instructor": "لينا   محمد على عبدالخالق",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Sunday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "Y",
+                    "Instructor": "محمد يوسف محمود محمد الجناينى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "Y",
+                    "Instructor": "ياسمين   غريب محمد موسي",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "A": [
+                {
+                    "Group": "A",
+                    "Instructor": "احمد  محمد احمد مرسى",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "A",
+                    "Instructor": "عمر محمود صبرى محمد سيف",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Tuesday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "A",
+                    "Instructor": "احمد  محمد احمد مرسى",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "Z": [
+                {
+                    "Group": "Z",
+                    "Instructor": "N/A",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 3,
+                    "end-time": 4
+                },
+                {
+                    "Group": "Z",
+                    "Instructor": "محمد  علاء محمد مراد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 11,
+                    "end-time": 12
+                },
+                {
+                    "Group": "Z",
+                    "Instructor": "محمد يوسف محمود محمد الجناينى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 1,
+                    "end-time": 2
+                }
+            ],
+            "V": [
+                {
+                    "Group": "V",
+                    "Instructor": "N/A",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 5,
+                    "end-time": 6
+                },
+                {
+                    "Group": "V",
+                    "Instructor": "محمد  علاء محمد مراد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 9,
+                    "end-time": 10
+                },
+                {
+                    "Group": "V",
+                    "Instructor": "محمد يوسف محمود محمد الجناينى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ],
+            "W": [
+                {
+                    "Group": "W",
+                    "Instructor": "محمد  علاء محمد مراد",
+                    "Type": "Section",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Wednesday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "W",
+                    "Instructor": "ياسمين   غريب محمد موسي",
+                    "Type": "Lab",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 7,
+                    "end-time": 8
+                },
+                {
+                    "Group": "W",
+                    "Instructor": "محمد يوسف محمود محمد الجناينى",
+                    "Type": "Lecture",
+                    "Department": "هندسة الحاسبات ق.م //",
+                    "Course": "ECE2202 - Digital Systems Analysis ",
+                    "Day": "Thursday",
+                    "start-time": 5,
+                    "end-time": 6
+                }
+            ]
+        }
+    }
+}
